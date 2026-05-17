@@ -167,7 +167,7 @@ const Contact = () => {
             </svg>
           </a>
           <a
-            href="https://x.com/AnujMishra5803"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-purple-500"
