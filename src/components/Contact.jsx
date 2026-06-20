@@ -27,6 +27,7 @@ const Contact = () => {
           transition={{ delay: 0.3, duration: 0.5 }}
           className="text-4xl font-bold"
         >
+          {/* rohit sharma */}
           Contact With <span className="text-purple-500">Me</span>
         </motion.h2>
         <motion.p
